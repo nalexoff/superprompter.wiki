@@ -1,6 +1,8 @@
 # GPT
 [Super Prompter](https://chat.openai.com/g/g-bUK7Dn2Lj-super-prompter)
 
+[detailed instructions for Super Prompter](https://github.com/nalexoff/superprompter/blob/14fa8a81c7dc6fc48d912d042f2da3a4b0fa3133/instructions)
+
 # Background
 I wanted to experiment with GPT creation and thought an assistant that helps you write detailed Instructions for other GPTs would be an interesting use case to explore. 
 

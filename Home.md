@@ -1,5 +1,5 @@
 # GPT
-[https://chat.openai.com/g/g-bUK7Dn2Lj-super-prompter](Link to Super Prompter)
+[Super Prompter](https://chat.openai.com/g/g-bUK7Dn2Lj-super-prompter)
 
 # Background
 I wanted to experiment with GPT creation and thought an assistant that helps you write detailed Instructions for other GPTs would be an interesting use case to explore. 
